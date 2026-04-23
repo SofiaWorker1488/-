@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="{% static "styles.css" %}">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <div id="menu">
+                <a href="/">Главная</a>
+                <a href="/about">О нас</a>
+                <a href="/contacts">Контакты</a>
+                <a class="active" href="/blog">Блог</a>
+            </div>
+        </div>
+        <div id="container">
+            <div id="sidebar">
+                <ul>
+                    {% for k in kategorii %}
+                        <li><a href="/category/{{ k.id }}">{{ k.name }}</a></li>
+                    {% endfor %}
+                </ul>
+            </div>
+        
+            <div id="content">
+                <h1>Блог</h1>
+                <p>Всем привет, меня зовут Золочевский Иван и это мой блог</p>
+            </div>
+        </div>
+        <div id="footer">
+            footer
+        </div>
+    </div>
+</body>
+</html>

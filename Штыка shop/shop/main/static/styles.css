@@ -1,0 +1,44 @@
+#wrapper {
+    border: black solid;
+}
+
+#header {
+    border-bottom: black solid;
+
+}
+
+#container {
+    display: flex;
+    justify-content: space-between;
+    min-height: 500px;
+}
+
+#sidebar {
+    width: 30%;
+    border-right: black solid;
+}
+
+#content {
+    width: 65%;
+    border-left: black solid;
+}
+
+#footer {
+    border-top: black solid;
+    min-height: 100px;
+}
+
+
+#menu {
+	display: flex;
+	background-color: #16A177;
+}
+#menu a {
+	padding: 15px 40px;
+	font: 16px Arial;
+	text-decoration: none;
+	color: white;
+}
+#menu a:hover, #menu a.active {
+	background-color: #16785C;
+}
